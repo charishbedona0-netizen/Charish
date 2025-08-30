@@ -1,0 +1,17 @@
+# create project folder and move into it
+mkdir charish-site
+cd charish-site
+
+# copy your index.html into this folder, then:
+git init
+git add index.html
+git commit -m "Initial commit"
+
+# rename branch to main
+git branch -M main
+
+# add remote (replace <username> and <repo>)
+git remote add origin https://github.com/<username>/<repo>.git
+
+# push to GitHub
+git push -u origin main
